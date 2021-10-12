@@ -1,0 +1,2 @@
+Welcome to the India wiki!
+YubTub is like a BLOG to detail the experiences faced in building an application and learning Angular. With that being the case, we're posting the code, along with the errors we get from the code.
